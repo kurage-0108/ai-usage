@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-02T03:27:41.884742+09:00",
- "updated_text": "12/02 03:27",
+ "updated_at": "2026-12-02T03:57:38.944665+09:00",
+ "updated_text": "12/02 03:57",
  "services": [
   {
    "id": "claude",
@@ -10,16 +10,16 @@
    "windows": [
     {
      "label": "5時間",
-     "used_pct": 0.0,
-     "remaining_pct": 100.0,
-     "resets_at": null,
-     "reset_text": null
+     "used_pct": 21.0,
+     "remaining_pct": 79.0,
+     "resets_at": "2026-12-02T08:40:00.442472+09:00",
+     "reset_text": "12/02 08:40"
     },
     {
      "label": "週間",
-     "used_pct": 96.0,
-     "remaining_pct": 4.0,
-     "resets_at": "2026-12-02T06:00:00.225555+09:00",
+     "used_pct": 97.0,
+     "remaining_pct": 3.0,
+     "resets_at": "2026-12-02T06:00:00.442497+09:00",
      "reset_text": "12/02 06:00"
     }
    ]
@@ -32,20 +32,20 @@
    "windows": [
     {
      "label": "5時間",
-     "used_pct": 0.0,
-     "remaining_pct": 100.0,
-     "resets_at": "2026-12-02T07:34:58+09:00",
-     "reset_text": "12/02 07:34"
+     "used_pct": 5.0,
+     "remaining_pct": 95.0,
+     "resets_at": "2026-12-02T07:35:00+09:00",
+     "reset_text": "12/02 07:35"
     },
     {
      "label": "週間",
-     "used_pct": 3.0,
-     "remaining_pct": 97.0,
+     "used_pct": 4.0,
+     "remaining_pct": 96.0,
      "resets_at": "2026-12-05T12:28:27+09:00",
      "reset_text": "12/05 12:28"
     }
    ],
-   "note": "Codex最終利用 2026-12-01T17:34:58.970Z の記録から算出"
+   "note": "Codex最終利用 2026-12-01T18:35:48.024Z の記録から算出"
   },
   {
    "id": "gemini",
@@ -55,17 +55,17 @@
    "windows": [
     {
      "label": "5時間",
-     "used_pct": 0.0,
-     "remaining_pct": 100.0,
-     "resets_at": null,
-     "reset_text": null
+     "used_pct": 18.0,
+     "remaining_pct": 82.0,
+     "resets_at": "2026-12-02T08:34:04+09:00",
+     "reset_text": "12/02 08:34"
     },
     {
      "label": "週間",
-     "used_pct": 0.0,
-     "remaining_pct": 100.0,
-     "resets_at": null,
-     "reset_text": null
+     "used_pct": 5.9,
+     "remaining_pct": 94.1,
+     "resets_at": "2026-12-09T03:34:04+09:00",
+     "reset_text": "12/09 03:34"
     }
    ]
   },
