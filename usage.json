@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-02T21:27:38.434852+09:00",
- "updated_text": "12/02 21:27",
+ "updated_at": "2026-12-02T21:57:46.229756+09:00",
+ "updated_text": "12/02 21:57",
  "services": [
   {
    "id": "claude",
@@ -19,8 +19,8 @@
      "label": "週間",
      "used_pct": 6.0,
      "remaining_pct": 94.0,
-     "resets_at": "2026-12-09T06:00:00.099323+09:00",
-     "reset_text": "12/09 06:00"
+     "resets_at": "2026-12-09T05:59:59.845016+09:00",
+     "reset_text": "12/09 05:59"
     }
    ]
   },
@@ -78,8 +78,8 @@
    "windows": [
     {
      "label": "週間",
-     "used_pct": 43.0,
-     "remaining_pct": 57.0,
+     "used_pct": 44.0,
+     "remaining_pct": 56.0,
      "resets_at": "2026-12-07T17:12:00+09:00",
      "reset_text": "12/07 17:12"
     }
@@ -93,10 +93,11 @@
    "windows": [
     {
      "label": "週間",
-     "used_pct": 100.0,
-     "remaining_pct": 0.0,
-     "resets_at": "2026-12-02T21:34:00+09:00",
-     "reset_text": "12/02 21:34"
+     "used_pct": 0.0,
+     "remaining_pct": 100.0,
+     "resets_at": null,
+     "reset_text": null,
+     "note": "窓はリセット済み（次回読み取りで更新）"
     }
    ],
    "note": "grok.com実測 12/02 19:36 時点（Grok Build 100%（週間上限到達））"
