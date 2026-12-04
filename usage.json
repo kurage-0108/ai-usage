@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-05T01:27:46.291205+09:00",
- "updated_text": "12/05 01:27",
+ "updated_at": "2026-12-05T01:57:41.074537+09:00",
+ "updated_text": "12/05 01:57",
  "services": [
   {
    "id": "claude",
@@ -10,17 +10,17 @@
    "windows": [
     {
      "label": "5時間",
-     "used_pct": 1.0,
-     "remaining_pct": 99.0,
-     "resets_at": "2026-12-05T05:20:00.382011+09:00",
-     "reset_text": "12/05 05:20"
+     "used_pct": 21.0,
+     "remaining_pct": 79.0,
+     "resets_at": "2026-12-05T05:19:59.918858+09:00",
+     "reset_text": "12/05 05:19"
     },
     {
      "label": "週間",
-     "used_pct": 20.0,
-     "remaining_pct": 80.0,
-     "resets_at": "2026-12-09T06:00:00.382036+09:00",
-     "reset_text": "12/09 06:00"
+     "used_pct": 21.0,
+     "remaining_pct": 79.0,
+     "resets_at": "2026-12-09T05:59:59.918902+09:00",
+     "reset_text": "12/09 05:59"
     }
    ]
   },
@@ -32,21 +32,20 @@
    "windows": [
     {
      "label": "5時間",
-     "used_pct": 0.0,
-     "remaining_pct": 100.0,
-     "resets_at": null,
-     "reset_text": null,
-     "note": "窓はリセット済み"
+     "used_pct": 4.0,
+     "remaining_pct": 96.0,
+     "resets_at": "2026-12-05T06:49:11+09:00",
+     "reset_text": "12/05 06:49"
     },
     {
      "label": "週間",
-     "used_pct": 1.0,
-     "remaining_pct": 99.0,
+     "used_pct": 2.0,
+     "remaining_pct": 98.0,
      "resets_at": "2026-12-11T01:51:01+09:00",
      "reset_text": "12/11 01:51"
     }
    ],
-   "note": "Codex最終利用 2026-12-03T16:52:41.527Z の記録から算出"
+   "note": "Codex最終利用 2026-12-04T16:50:23.303Z の記録から算出"
   },
   {
    "id": "gemini",
@@ -56,15 +55,15 @@
    "windows": [
     {
      "label": "5時間",
-     "used_pct": 0.0,
-     "remaining_pct": 100.0,
-     "resets_at": null,
-     "reset_text": null
+     "used_pct": 10.0,
+     "remaining_pct": 90.0,
+     "resets_at": "2026-12-05T06:34:41+09:00",
+     "reset_text": "12/05 06:34"
     },
     {
      "label": "週間",
-     "used_pct": 12.3,
-     "remaining_pct": 87.7,
+     "used_pct": 15.2,
+     "remaining_pct": 84.8,
      "resets_at": "2026-12-09T03:34:04+09:00",
      "reset_text": "12/09 03:34"
     }
@@ -78,8 +77,8 @@
    "windows": [
     {
      "label": "週間",
-     "used_pct": 81.0,
-     "remaining_pct": 19.0,
+     "used_pct": 82.0,
+     "remaining_pct": 18.0,
      "resets_at": "2026-12-07T17:12:00+09:00",
      "reset_text": "12/07 17:12"
     }
