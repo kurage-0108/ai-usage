@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-05T13:27:40.230086+09:00",
- "updated_text": "12/05 13:27",
+ "updated_at": "2026-12-05T13:57:39.493412+09:00",
+ "updated_text": "12/05 13:57",
  "services": [
   {
    "id": "claude",
@@ -10,17 +10,17 @@
    "windows": [
     {
      "label": "5時間",
-     "used_pct": 48.0,
-     "remaining_pct": 52.0,
-     "resets_at": "2026-12-05T13:49:59.857796+09:00",
-     "reset_text": "12/05 13:49"
+     "used_pct": 0.0,
+     "remaining_pct": 100.0,
+     "resets_at": null,
+     "reset_text": null
     },
     {
      "label": "週間",
      "used_pct": 27.0,
      "remaining_pct": 73.0,
-     "resets_at": "2026-12-09T05:59:59.857819+09:00",
-     "reset_text": "12/09 05:59"
+     "resets_at": "2026-12-09T06:00:00.359032+09:00",
+     "reset_text": "12/09 06:00"
     }
    ]
   },
@@ -56,15 +56,15 @@
    "windows": [
     {
      "label": "5時間",
-     "used_pct": 17.9,
-     "remaining_pct": 82.1,
+     "used_pct": 28.2,
+     "remaining_pct": 71.8,
      "resets_at": "2026-12-05T16:39:49+09:00",
      "reset_text": "12/05 16:39"
     },
     {
      "label": "週間",
-     "used_pct": 20.5,
-     "remaining_pct": 79.5,
+     "used_pct": 23.3,
+     "remaining_pct": 76.7,
      "resets_at": "2026-12-09T03:34:04+09:00",
      "reset_text": "12/09 03:34"
     }
@@ -78,8 +78,8 @@
    "windows": [
     {
      "label": "週間",
-     "used_pct": 94.0,
-     "remaining_pct": 6.0,
+     "used_pct": 95.0,
+     "remaining_pct": 5.0,
      "resets_at": "2026-12-07T17:12:00+09:00",
      "reset_text": "12/07 17:12"
     }
@@ -93,14 +93,13 @@
    "windows": [
     {
      "label": "週間",
-     "used_pct": 0.0,
-     "remaining_pct": 100.0,
-     "resets_at": null,
-     "reset_text": null,
-     "note": "窓はリセット済み（次回読み取りで更新）"
+     "used_pct": 31.0,
+     "remaining_pct": 69.0,
+     "resets_at": "2026-12-09T21:34:31.812000+09:00",
+     "reset_text": "12/09 21:34",
+     "starts_at": "2026-12-02T21:34:31.812000+09:00"
     }
-   ],
-   "note": "grok.com実測 12/02 19:36 時点（Grok Build 100%（週間上限到達））"
+   ]
   }
  ]
 }
