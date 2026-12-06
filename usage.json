@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-06T19:10:38.129474+09:00",
- "updated_text": "12/06 19:10",
+ "updated_at": "2026-12-06T21:40:56.028504+09:00",
+ "updated_text": "12/06 21:40",
  "services": [
   {
    "id": "claude",
    "name": "Claude",
    "plan": "Pro",
    "status": "error",
-   "note": "読み取り失敗: RemoteDisconnected"
+   "note": "読み取り失敗: IncompleteRead"
   },
   {
    "id": "chatgpt",
@@ -19,8 +19,9 @@
      "label": "5時間",
      "used_pct": 0.0,
      "remaining_pct": 100.0,
-     "resets_at": "2026-12-06T21:05:06+09:00",
-     "reset_text": "12/06 21:05"
+     "resets_at": null,
+     "reset_text": null,
+     "note": "窓はリセット済み"
     },
     {
      "label": "週間",
@@ -40,10 +41,10 @@
    "windows": [
     {
      "label": "5時間",
-     "used_pct": 7.6,
-     "remaining_pct": 92.4,
-     "resets_at": "2026-12-06T21:03:57+09:00",
-     "reset_text": "12/06 21:03"
+     "used_pct": 0.0,
+     "remaining_pct": 100.0,
+     "resets_at": null,
+     "reset_text": null
     },
     {
      "label": "週間",
