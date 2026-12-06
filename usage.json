@@ -1,13 +1,28 @@
 {
- "updated_at": "2026-12-06T18:17:54.513954+09:00",
- "updated_text": "12/06 18:17",
+ "updated_at": "2026-12-06T18:23:11.685593+09:00",
+ "updated_text": "12/06 18:23",
  "services": [
   {
    "id": "claude",
    "name": "Claude",
    "plan": "Pro",
-   "status": "error",
-   "note": "読み取り失敗: IncompleteRead"
+   "status": "ok",
+   "windows": [
+    {
+     "label": "5時間",
+     "used_pct": 3.0,
+     "remaining_pct": 97.0,
+     "resets_at": "2026-12-06T20:49:59.831399+09:00",
+     "reset_text": "12/06 20:49"
+    },
+    {
+     "label": "週間",
+     "used_pct": 37.0,
+     "remaining_pct": 63.0,
+     "resets_at": "2026-12-09T06:00:00.831426+09:00",
+     "reset_text": "12/09 06:00"
+    }
+   ]
   },
   {
    "id": "chatgpt",
