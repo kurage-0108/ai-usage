@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-08T00:10:14.776588+09:00",
- "updated_text": "12/08 00:10",
+ "updated_at": "2026-12-08T00:15:18.048838+09:00",
+ "updated_text": "12/08 00:15",
  "services": [
   {
    "id": "claude",
@@ -74,9 +74,17 @@
    "id": "grok",
    "name": "Grok",
    "plan": "Plus",
-   "status": "manual",
-   "windows": [],
-   "note": "自動取得失敗・要確認（TimeoutExpired）"
+   "status": "ok",
+   "windows": [
+    {
+     "label": "週間",
+     "used_pct": 60.0,
+     "remaining_pct": 40.0,
+     "resets_at": "2026-12-09T21:34:31.812000+09:00",
+     "reset_text": "12/09 21:34",
+     "starts_at": "2026-12-02T21:34:31.812000+09:00"
+    }
+   ]
   }
  ]
 }
