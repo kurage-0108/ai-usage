@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-08T01:43:19.673696+09:00",
- "updated_text": "12/08 01:43",
+ "updated_at": "2026-12-08T01:48:42.206007+09:00",
+ "updated_text": "12/08 01:48",
  "services": [
   {
    "id": "claude",
    "name": "Claude",
    "plan": "Pro",
    "status": "error",
-   "note": "読み取り失敗: HTTPError"
+   "note": "読み取り失敗: RemoteDisconnected"
   },
   {
    "id": "chatgpt",
@@ -41,8 +41,8 @@
    "windows": [
     {
      "label": "5時間",
-     "used_pct": 11.6,
-     "remaining_pct": 88.4,
+     "used_pct": 14.6,
+     "remaining_pct": 85.4,
      "resets_at": "2026-12-08T06:34:41+09:00",
      "reset_text": "12/08 06:34"
     },
