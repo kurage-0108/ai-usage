@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-09T21:31:20.595040+09:00",
- "updated_text": "12/09 21:31",
+ "updated_at": "2026-12-09T21:36:31.058427+09:00",
+ "updated_text": "12/09 21:36",
  "services": [
   {
    "id": "claude",
@@ -12,14 +12,14 @@
      "label": "5時間",
      "used_pct": 4.0,
      "remaining_pct": 96.0,
-     "resets_at": "2026-12-09T22:20:00.017657+09:00",
+     "resets_at": "2026-12-09T22:20:00.291764+09:00",
      "reset_text": "12/09 22:20"
     },
     {
      "label": "週間",
      "used_pct": 3.0,
      "remaining_pct": 97.0,
-     "resets_at": "2026-12-16T06:00:00.017683+09:00",
+     "resets_at": "2026-12-16T06:00:00.291785+09:00",
      "reset_text": "12/16 06:00"
     }
    ]
@@ -89,17 +89,9 @@
    "id": "grok",
    "name": "Grok",
    "plan": "Plus",
-   "status": "ok",
-   "windows": [
-    {
-     "label": "週間",
-     "used_pct": 67.0,
-     "remaining_pct": 33.0,
-     "resets_at": "2026-12-09T21:34:31.812000+09:00",
-     "reset_text": "12/09 21:34",
-     "starts_at": "2026-12-02T21:34:31.812000+09:00"
-    }
-   ]
+   "status": "manual",
+   "windows": [],
+   "note": "自動取得失敗・要確認（ValueError）"
   }
  ]
 }
