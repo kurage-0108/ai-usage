@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-10T01:31:21.289129+09:00",
- "updated_text": "12/10 01:31",
+ "updated_at": "2026-12-10T01:36:41.211126+09:00",
+ "updated_text": "12/10 01:36",
  "services": [
   {
    "id": "claude",
@@ -22,7 +22,8 @@
      "resets_at": "2026-12-16T05:59:59.536830+09:00",
      "reset_text": "12/16 05:59"
     }
-   ]
+   ],
+   "note": "取得失敗のため前回値（12/10 01:31）を表示中"
   },
   {
    "id": "chatgpt",
@@ -56,15 +57,15 @@
    "windows": [
     {
      "label": "5時間",
-     "used_pct": 6.2,
-     "remaining_pct": 93.8,
+     "used_pct": 8.7,
+     "remaining_pct": 91.3,
      "resets_at": "2026-12-10T05:00:11+09:00",
      "reset_text": "12/10 05:00"
     },
     {
      "label": "週間",
-     "used_pct": 55.4,
-     "remaining_pct": 44.6,
+     "used_pct": 56.4,
+     "remaining_pct": 43.6,
      "resets_at": "2026-12-13T11:03:57+09:00",
      "reset_text": "12/13 11:03"
     }
