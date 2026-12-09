@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-10T00:15:39.390240+09:00",
- "updated_text": "12/10 00:15",
+ "updated_at": "2026-12-10T00:19:23.661921+09:00",
+ "updated_text": "12/10 00:19",
  "services": [
   {
    "id": "claude",
@@ -19,8 +19,8 @@
      "label": "週間",
      "used_pct": 3.0,
      "remaining_pct": 97.0,
-     "resets_at": "2026-12-16T05:59:59.697678+09:00",
-     "reset_text": "12/16 05:59"
+     "resets_at": "2026-12-16T06:00:00.242703+09:00",
+     "reset_text": "12/16 06:00"
     }
    ]
   },
@@ -52,8 +52,23 @@
    "id": "gemini",
    "name": "Antigravity",
    "plan": "AI Pro",
-   "status": "unavailable",
-   "note": "読み取りに失敗しました（agy /usage）"
+   "status": "ok",
+   "windows": [
+    {
+     "label": "5時間",
+     "used_pct": 2.5,
+     "remaining_pct": 97.5,
+     "resets_at": "2026-12-10T05:00:11+09:00",
+     "reset_text": "12/10 05:00"
+    },
+    {
+     "label": "週間",
+     "used_pct": 54.8,
+     "remaining_pct": 45.2,
+     "resets_at": "2026-12-13T11:03:57+09:00",
+     "reset_text": "12/13 11:03"
+    }
+   ]
   },
   {
    "id": "muse",
@@ -63,8 +78,8 @@
    "windows": [
     {
      "label": "週間",
-     "used_pct": 22.0,
-     "remaining_pct": 78.0,
+     "used_pct": 23.0,
+     "remaining_pct": 77.0,
      "resets_at": "2026-12-14T17:12:00+09:00",
      "reset_text": "12/14 17:12"
     }
@@ -76,7 +91,7 @@
    "plan": "Plus",
    "status": "manual",
    "windows": [],
-   "note": "自動取得失敗・要確認（RuntimeError）"
+   "note": "自動取得失敗・要確認（ValueError）"
   }
  ]
 }
