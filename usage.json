@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-11T01:47:15.610690+09:00",
- "updated_text": "12/11 01:47",
+ "updated_at": "2026-12-11T01:52:28.463564+09:00",
+ "updated_text": "12/11 01:52",
  "services": [
   {
    "id": "claude",
@@ -10,20 +10,19 @@
    "windows": [
     {
      "label": "5時間",
-     "used_pct": 0.0,
-     "remaining_pct": 100.0,
-     "resets_at": null,
-     "reset_text": null
+     "used_pct": 6.0,
+     "remaining_pct": 94.0,
+     "resets_at": "2026-12-11T06:49:59.513591+09:00",
+     "reset_text": "12/11 06:49"
     },
     {
      "label": "週間",
-     "used_pct": 5.0,
-     "remaining_pct": 95.0,
-     "resets_at": "2026-12-16T05:59:59.727428+09:00",
+     "used_pct": 6.0,
+     "remaining_pct": 94.0,
+     "resets_at": "2026-12-16T05:59:59.513611+09:00",
      "reset_text": "12/16 05:59"
     }
-   ],
-   "note": "取得失敗のため前回値（12/11 01:41）を表示中"
+   ]
   },
   {
    "id": "chatgpt",
@@ -33,21 +32,21 @@
    "windows": [
     {
      "label": "5時間",
+     "used_pct": 4.0,
+     "remaining_pct": 96.0,
+     "resets_at": "2026-12-11T03:40:50+09:00",
+     "reset_text": "12/11 03:40"
+    },
+    {
+     "label": "週間",
      "used_pct": 0.0,
      "remaining_pct": 100.0,
      "resets_at": null,
      "reset_text": null,
      "note": "窓はリセット済み"
-    },
-    {
-     "label": "週間",
-     "used_pct": 24.0,
-     "remaining_pct": 76.0,
-     "resets_at": "2026-12-11T01:51:01+09:00",
-     "reset_text": "12/11 01:51"
     }
    ],
-   "note": "Codex最終利用 2026-12-09T16:46:37.602Z の記録から算出"
+   "note": "Codex最終利用 2026-12-10T16:50:40.810Z の記録から算出"
   },
   {
    "id": "gemini",
@@ -57,15 +56,15 @@
    "windows": [
     {
      "label": "5時間",
-     "used_pct": 17.1,
-     "remaining_pct": 82.9,
+     "used_pct": 19.1,
+     "remaining_pct": 80.9,
      "resets_at": "2026-12-11T05:57:12+09:00",
      "reset_text": "12/11 05:57"
     },
     {
      "label": "週間",
-     "used_pct": 63.0,
-     "remaining_pct": 37.0,
+     "used_pct": 63.6,
+     "remaining_pct": 36.4,
      "resets_at": "2026-12-13T11:03:57+09:00",
      "reset_text": "12/13 11:03"
     }
