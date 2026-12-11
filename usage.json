@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-11T16:31:55.761251+09:00",
- "updated_text": "12/11 16:31",
+ "updated_at": "2026-12-11T16:41:29.405341+09:00",
+ "updated_text": "12/11 16:41",
  "services": [
   {
    "id": "claude",
@@ -12,15 +12,15 @@
      "label": "5時間",
      "used_pct": 100.0,
      "remaining_pct": 0.0,
-     "resets_at": "2026-12-11T19:29:59.776765+09:00",
-     "reset_text": "12/11 19:29"
+     "resets_at": "2026-12-11T19:30:00.291230+09:00",
+     "reset_text": "12/11 19:30"
     },
     {
      "label": "週間",
      "used_pct": 24.0,
      "remaining_pct": 76.0,
-     "resets_at": "2026-12-16T05:59:59.776787+09:00",
-     "reset_text": "12/16 05:59"
+     "resets_at": "2026-12-16T06:00:00.291260+09:00",
+     "reset_text": "12/16 06:00"
     }
    ]
   },
@@ -32,20 +32,20 @@
    "windows": [
     {
      "label": "5時間",
-     "used_pct": 79.0,
-     "remaining_pct": 21.0,
-     "resets_at": "2026-12-11T16:32:05+09:00",
-     "reset_text": "12/11 16:32"
+     "used_pct": 2.0,
+     "remaining_pct": 98.0,
+     "resets_at": "2026-12-11T21:32:06+09:00",
+     "reset_text": "12/11 21:32"
     },
     {
      "label": "週間",
-     "used_pct": 12.0,
-     "remaining_pct": 88.0,
+     "used_pct": 13.0,
+     "remaining_pct": 87.0,
      "resets_at": "2026-12-18T11:32:05+09:00",
      "reset_text": "12/18 11:32"
     }
    ],
-   "note": "Codex最終利用 2026-12-11T07:31:25.970Z の記録から算出"
+   "note": "Codex最終利用 2026-12-11T07:34:48.961Z の記録から算出"
   },
   {
    "id": "gemini",
@@ -88,9 +88,17 @@
    "id": "grok",
    "name": "Grok",
    "plan": "Plus",
-   "status": "manual",
-   "windows": [],
-   "note": "自動取得失敗・要確認（RuntimeError）"
+   "status": "ok",
+   "windows": [
+    {
+     "label": "週間",
+     "used_pct": 8.0,
+     "remaining_pct": 92.0,
+     "resets_at": "2026-12-16T21:34:31.812000+09:00",
+     "reset_text": "12/16 21:34",
+     "starts_at": "2026-12-09T21:34:31.812000+09:00"
+    }
+   ]
   }
  ]
 }
