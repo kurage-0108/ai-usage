@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-11T18:11:57.665343+09:00",
- "updated_text": "12/11 18:11",
+ "updated_at": "2026-12-11T18:17:09.663445+09:00",
+ "updated_text": "12/11 18:17",
  "services": [
   {
    "id": "claude",
@@ -89,17 +89,9 @@
    "id": "grok",
    "name": "Grok",
    "plan": "Plus",
-   "status": "ok",
-   "windows": [
-    {
-     "label": "週間",
-     "used_pct": 8.0,
-     "remaining_pct": 92.0,
-     "resets_at": "2026-12-16T21:34:31.812000+09:00",
-     "reset_text": "12/16 21:34",
-     "starts_at": "2026-12-09T21:34:31.812000+09:00"
-    }
-   ]
+   "status": "manual",
+   "windows": [],
+   "note": "自動取得失敗・要確認（RuntimeError）"
   }
  ]
 }
