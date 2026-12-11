@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-11T11:49:24.333884+09:00",
- "updated_text": "12/11 11:49",
+ "updated_at": "2026-12-11T11:54:53.275254+09:00",
+ "updated_text": "12/11 11:54",
  "services": [
   {
    "id": "claude",
@@ -10,16 +10,16 @@
    "windows": [
     {
      "label": "5時間",
-     "used_pct": 38.0,
-     "remaining_pct": 62.0,
-     "resets_at": "2026-12-11T14:20:00.939692+09:00",
+     "used_pct": 47.0,
+     "remaining_pct": 53.0,
+     "resets_at": "2026-12-11T14:20:00.667297+09:00",
      "reset_text": "12/11 14:20"
     },
     {
      "label": "週間",
-     "used_pct": 10.0,
-     "remaining_pct": 90.0,
-     "resets_at": "2026-12-16T06:00:00.939711+09:00",
+     "used_pct": 11.0,
+     "remaining_pct": 89.0,
+     "resets_at": "2026-12-16T06:00:00.667316+09:00",
      "reset_text": "12/16 06:00"
     }
    ]
