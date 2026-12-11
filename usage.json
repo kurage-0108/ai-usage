@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-11T14:47:22.369909+09:00",
- "updated_text": "12/11 14:47",
+ "updated_at": "2026-12-11T14:51:59.760997+09:00",
+ "updated_text": "12/11 14:51",
  "services": [
   {
    "id": "claude",
@@ -10,20 +10,19 @@
    "windows": [
     {
      "label": "5時間",
-     "used_pct": 35.0,
-     "remaining_pct": 65.0,
-     "resets_at": "2026-12-11T19:30:00.351243+09:00",
+     "used_pct": 64.0,
+     "remaining_pct": 36.0,
+     "resets_at": "2026-12-11T19:30:00.153734+09:00",
      "reset_text": "12/11 19:30"
     },
     {
      "label": "週間",
-     "used_pct": 18.0,
-     "remaining_pct": 82.0,
-     "resets_at": "2026-12-16T06:00:00.351266+09:00",
+     "used_pct": 21.0,
+     "remaining_pct": 79.0,
+     "resets_at": "2026-12-16T06:00:00.153754+09:00",
      "reset_text": "12/16 06:00"
     }
-   ],
-   "note": "取得失敗のため前回値（12/11 14:41）を表示中"
+   ]
   },
   {
    "id": "chatgpt",
@@ -33,20 +32,20 @@
    "windows": [
     {
      "label": "5時間",
-     "used_pct": 51.0,
-     "remaining_pct": 49.0,
+     "used_pct": 55.0,
+     "remaining_pct": 45.0,
      "resets_at": "2026-12-11T16:32:05+09:00",
      "reset_text": "12/11 16:32"
     },
     {
      "label": "週間",
-     "used_pct": 8.0,
-     "remaining_pct": 92.0,
+     "used_pct": 9.0,
+     "remaining_pct": 91.0,
      "resets_at": "2026-12-18T11:32:05+09:00",
      "reset_text": "12/18 11:32"
     }
    ],
-   "note": "Codex最終利用 2026-12-11T05:46:53.768Z の記録から算出"
+   "note": "Codex最終利用 2026-12-11T05:51:18.272Z の記録から算出"
   },
   {
    "id": "gemini",
