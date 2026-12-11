@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-11T14:41:48.669945+09:00",
- "updated_text": "12/11 14:41",
+ "updated_at": "2026-12-11T14:47:22.369909+09:00",
+ "updated_text": "12/11 14:47",
  "services": [
   {
    "id": "claude",
@@ -22,7 +22,8 @@
      "resets_at": "2026-12-16T06:00:00.351266+09:00",
      "reset_text": "12/16 06:00"
     }
-   ]
+   ],
+   "note": "取得失敗のため前回値（12/11 14:41）を表示中"
   },
   {
    "id": "chatgpt",
@@ -32,20 +33,20 @@
    "windows": [
     {
      "label": "5時間",
-     "used_pct": 41.0,
-     "remaining_pct": 59.0,
+     "used_pct": 51.0,
+     "remaining_pct": 49.0,
      "resets_at": "2026-12-11T16:32:05+09:00",
      "reset_text": "12/11 16:32"
     },
     {
      "label": "週間",
-     "used_pct": 6.0,
-     "remaining_pct": 94.0,
+     "used_pct": 8.0,
+     "remaining_pct": 92.0,
      "resets_at": "2026-12-18T11:32:05+09:00",
      "reset_text": "12/18 11:32"
     }
    ],
-   "note": "Codex最終利用 2026-12-11T05:41:23.589Z の記録から算出"
+   "note": "Codex最終利用 2026-12-11T05:46:53.768Z の記録から算出"
   },
   {
    "id": "gemini",
