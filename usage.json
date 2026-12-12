@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-12T15:03:22.673148+09:00",
- "updated_text": "12/12 15:03",
+ "updated_at": "2026-12-12T15:08:53.765852+09:00",
+ "updated_text": "12/12 15:08",
  "services": [
   {
    "id": "claude",
@@ -12,15 +12,15 @@
      "label": "5時間",
      "used_pct": 3.0,
      "remaining_pct": 97.0,
-     "resets_at": "2026-12-12T16:59:59.628033+09:00",
-     "reset_text": "12/12 16:59"
+     "resets_at": "2026-12-12T17:00:00.480161+09:00",
+     "reset_text": "12/12 17:00"
     },
     {
      "label": "週間",
      "used_pct": 24.0,
      "remaining_pct": 76.0,
-     "resets_at": "2026-12-16T05:59:59.628056+09:00",
-     "reset_text": "12/16 05:59"
+     "resets_at": "2026-12-16T06:00:00.480186+09:00",
+     "reset_text": "12/16 06:00"
     }
    ]
   },
@@ -32,8 +32,8 @@
    "windows": [
     {
      "label": "5時間",
-     "used_pct": 23.0,
-     "remaining_pct": 77.0,
+     "used_pct": 24.0,
+     "remaining_pct": 76.0,
      "resets_at": "2026-12-12T18:15:56+09:00",
      "reset_text": "12/12 18:15"
     },
@@ -45,7 +45,7 @@
      "reset_text": "12/19 13:15"
     }
    ],
-   "note": "Codex最終利用 2026-12-12T05:59:06.565Z の記録から算出"
+   "note": "Codex最終利用 2026-12-12T06:07:19.798Z の記録から算出"
   },
   {
    "id": "gemini",
@@ -55,15 +55,15 @@
    "windows": [
     {
      "label": "5時間",
-     "used_pct": 0.0,
-     "remaining_pct": 100.0,
+     "used_pct": 5.7,
+     "remaining_pct": 94.3,
      "resets_at": "2026-12-12T20:03:12+09:00",
      "reset_text": "12/12 20:03"
     },
     {
      "label": "週間",
-     "used_pct": 80.3,
-     "remaining_pct": 19.7,
+     "used_pct": 82.3,
+     "remaining_pct": 17.7,
      "resets_at": "2026-12-13T11:03:57+09:00",
      "reset_text": "12/13 11:03"
     }
