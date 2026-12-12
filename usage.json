@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-12T13:59:04.076933+09:00",
- "updated_text": "12/12 13:59",
+ "updated_at": "2026-12-12T14:04:38.910694+09:00",
+ "updated_text": "12/12 14:04",
  "services": [
   {
    "id": "claude",
@@ -22,7 +22,8 @@
      "resets_at": "2026-12-16T05:59:59.811692+09:00",
      "reset_text": "12/16 05:59"
     }
-   ]
+   ],
+   "note": "取得失敗のため前回値（12/12 13:59）を表示中"
   },
   {
    "id": "chatgpt",
@@ -32,8 +33,8 @@
    "windows": [
     {
      "label": "5時間",
-     "used_pct": 18.0,
-     "remaining_pct": 82.0,
+     "used_pct": 19.0,
+     "remaining_pct": 81.0,
      "resets_at": "2026-12-12T18:15:56+09:00",
      "reset_text": "12/12 18:15"
     },
@@ -45,7 +46,7 @@
      "reset_text": "12/19 13:15"
     }
    ],
-   "note": "Codex最終利用 2026-12-12T04:57:44.042Z の記録から算出"
+   "note": "Codex最終利用 2026-12-12T04:59:47.802Z の記録から算出"
   },
   {
    "id": "gemini",
@@ -55,15 +56,15 @@
    "windows": [
     {
      "label": "5時間",
-     "used_pct": 47.6,
-     "remaining_pct": 52.4,
+     "used_pct": 47.2,
+     "remaining_pct": 52.8,
      "resets_at": "2026-12-12T14:21:25+09:00",
      "reset_text": "12/12 14:21"
     },
     {
      "label": "週間",
-     "used_pct": 81.1,
-     "remaining_pct": 18.9,
+     "used_pct": 80.6,
+     "remaining_pct": 19.4,
      "resets_at": "2026-12-13T11:03:57+09:00",
      "reset_text": "12/13 11:03"
     }
@@ -77,8 +78,8 @@
    "windows": [
     {
      "label": "週間",
-     "used_pct": 45.0,
-     "remaining_pct": 55.0,
+     "used_pct": 46.0,
+     "remaining_pct": 54.0,
      "resets_at": "2026-12-14T17:12:00+09:00",
      "reset_text": "12/14 17:12"
     }
