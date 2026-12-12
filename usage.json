@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-12T10:59:07.525238+09:00",
- "updated_text": "12/12 10:59",
+ "updated_at": "2026-12-12T11:04:39.222487+09:00",
+ "updated_text": "12/12 11:04",
  "services": [
   {
    "id": "claude",
@@ -79,8 +79,8 @@
    "windows": [
     {
      "label": "週間",
-     "used_pct": 43.0,
-     "remaining_pct": 57.0,
+     "used_pct": 44.0,
+     "remaining_pct": 56.0,
      "resets_at": "2026-12-14T17:12:00+09:00",
      "reset_text": "12/14 17:12"
     }
