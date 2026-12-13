@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-13T11:06:25.351453+09:00",
- "updated_text": "12/13 11:06",
+ "updated_at": "2026-12-13T11:11:55.375736+09:00",
+ "updated_text": "12/13 11:11",
  "services": [
   {
    "id": "claude",
@@ -19,12 +19,12 @@
      "label": "週間",
      "used_pct": 28.0,
      "remaining_pct": 72.0,
-     "resets_at": "2026-12-16T05:59:59.538486+09:00",
+     "resets_at": "2026-12-16T05:59:59.741062+09:00",
      "reset_text": "12/16 05:59"
     }
    ],
-   "last_attempt": "2026-12-13T11:06:25.351453+09:00",
-   "last_success": "2026-12-13T11:06:25.351453+09:00",
+   "last_attempt": "2026-12-13T11:11:55.375736+09:00",
+   "last_success": "2026-12-13T11:11:55.375736+09:00",
    "last_good_value": [
     {
      "label": "5時間",
@@ -37,7 +37,7 @@
      "label": "週間",
      "used_pct": 28.0,
      "remaining_pct": 72.0,
-     "resets_at": "2026-12-16T05:59:59.538486+09:00",
+     "resets_at": "2026-12-16T05:59:59.741062+09:00",
      "reset_text": "12/16 05:59"
     }
    ],
@@ -46,8 +46,8 @@
    "state": "ok",
    "state_icon": "🟢",
    "state_label": "通常",
-   "last_success_text": "12/13 11:06",
-   "reset_time": "2026-12-16T05:59:59.538486+09:00"
+   "last_success_text": "12/13 11:11",
+   "reset_time": "2026-12-16T05:59:59.741062+09:00"
   },
   {
    "id": "chatgpt",
@@ -72,8 +72,8 @@
     }
    ],
    "note": "Codex最終利用 2026-12-12T16:48:12.316Z の記録から算出",
-   "last_attempt": "2026-12-13T11:06:25.351453+09:00",
-   "last_success": "2026-12-13T11:06:25.351453+09:00",
+   "last_attempt": "2026-12-13T11:11:55.375736+09:00",
+   "last_success": "2026-12-13T11:11:55.375736+09:00",
    "last_good_value": [
     {
      "label": "5時間",
@@ -96,7 +96,7 @@
    "state": "ok",
    "state_icon": "🟢",
    "state_label": "通常",
-   "last_success_text": "12/13 11:06",
+   "last_success_text": "12/13 11:11",
    "reset_time": "2026-12-19T13:15:56+09:00"
   },
   {
@@ -120,8 +120,8 @@
      "reset_text": null
     }
    ],
-   "last_attempt": "2026-12-13T11:06:25.351453+09:00",
-   "last_success": "2026-12-13T11:06:25.351453+09:00",
+   "last_attempt": "2026-12-13T11:11:55.375736+09:00",
+   "last_success": "2026-12-13T11:11:55.375736+09:00",
    "last_good_value": [
     {
      "label": "5時間",
@@ -140,10 +140,10 @@
    ],
    "error_type": null,
    "consecutive_failures": 0,
-   "state": "just_reset",
+   "state": "ok",
    "state_icon": "🟢",
-   "state_label": "リセット直後",
-   "last_success_text": "12/13 11:06",
+   "state_label": "通常",
+   "last_success_text": "12/13 11:11",
    "reset_time": null
   },
   {
@@ -154,19 +154,19 @@
    "windows": [
     {
      "label": "週間",
-     "used_pct": 51.0,
-     "remaining_pct": 49.0,
+     "used_pct": 52.0,
+     "remaining_pct": 48.0,
      "resets_at": "2026-12-14T17:12:00+09:00",
      "reset_text": "12/14 17:12"
     }
    ],
-   "last_attempt": "2026-12-13T11:06:25.351453+09:00",
-   "last_success": "2026-12-13T11:06:25.351453+09:00",
+   "last_attempt": "2026-12-13T11:11:55.375736+09:00",
+   "last_success": "2026-12-13T11:11:55.375736+09:00",
    "last_good_value": [
     {
      "label": "週間",
-     "used_pct": 51.0,
-     "remaining_pct": 49.0,
+     "used_pct": 52.0,
+     "remaining_pct": 48.0,
      "resets_at": "2026-12-14T17:12:00+09:00",
      "reset_text": "12/14 17:12"
     }
@@ -176,7 +176,7 @@
    "state": "ok",
    "state_icon": "🟢",
    "state_label": "通常",
-   "last_success_text": "12/13 11:06",
+   "last_success_text": "12/13 11:11",
    "reset_time": "2026-12-14T17:12:00+09:00"
   },
   {
@@ -194,8 +194,8 @@
      "starts_at": "2026-12-09T21:34:31.812000+09:00"
     }
    ],
-   "last_attempt": "2026-12-13T11:06:25.351453+09:00",
-   "last_success": "2026-12-13T11:06:25.351453+09:00",
+   "last_attempt": "2026-12-13T11:11:55.375736+09:00",
+   "last_success": "2026-12-13T11:11:55.375736+09:00",
    "last_good_value": [
     {
      "label": "週間",
@@ -211,7 +211,7 @@
    "state": "ok",
    "state_icon": "🟢",
    "state_label": "通常",
-   "last_success_text": "12/13 11:06",
+   "last_success_text": "12/13 11:11",
    "reset_time": "2026-12-16T21:34:31.812000+09:00"
   }
  ]
