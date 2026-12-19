@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-19T16:12:00.506875+09:00",
- "updated_text": "12/19 16:12",
+ "updated_at": "2026-12-19T16:17:17.162268+09:00",
+ "updated_text": "12/19 16:17",
  "services": [
   {
    "id": "claude",
@@ -23,9 +23,8 @@
      "reset_text": "12/23 06:00"
     }
    ],
-   "note": "取得失敗のため前回値（12/19 15:56）を表示中",
-   "last_attempt": "2026-12-19T16:12:00.506875+09:00",
-   "last_success": "2026-12-19T15:56:29.908718+09:00",
+   "last_attempt": "2026-12-19T16:17:17.162268+09:00",
+   "last_success": "2026-12-19T16:17:17.162268+09:00",
    "last_good_value": [
     {
      "label": "5時間",
@@ -42,12 +41,12 @@
      "reset_text": "12/23 06:00"
     }
    ],
-   "error_type": "fetch",
-   "consecutive_failures": 3,
-   "state": "degraded",
-   "state_icon": "🟡",
-   "state_label": "一時取得失敗",
-   "last_success_text": "12/19 15:56",
+   "error_type": null,
+   "consecutive_failures": 0,
+   "state": "ok",
+   "state_icon": "🟢",
+   "state_label": "通常",
+   "last_success_text": "12/19 16:17",
    "reset_time": "2026-12-23T06:00:00+09:00"
   },
   {
@@ -73,8 +72,8 @@
     }
    ],
    "note": "Codex最終利用 2026-12-18T04:21:26.863Z の記録から算出",
-   "last_attempt": "2026-12-19T16:12:00.506875+09:00",
-   "last_success": "2026-12-19T16:12:00.506875+09:00",
+   "last_attempt": "2026-12-19T16:17:17.162268+09:00",
+   "last_success": "2026-12-19T16:17:17.162268+09:00",
    "last_good_value": [
     {
      "label": "5時間",
@@ -97,7 +96,7 @@
    "state": "ok",
    "state_icon": "🟢",
    "state_label": "通常",
-   "last_success_text": "12/19 16:12",
+   "last_success_text": "12/19 16:17",
    "reset_time": "2026-12-25T09:20:38+09:00"
   },
   {
@@ -121,8 +120,8 @@
      "reset_text": "12/20 11:03"
     }
    ],
-   "last_attempt": "2026-12-19T16:12:00.506875+09:00",
-   "last_success": "2026-12-19T16:12:00.506875+09:00",
+   "last_attempt": "2026-12-19T16:17:17.162268+09:00",
+   "last_success": "2026-12-19T16:17:17.162268+09:00",
    "last_good_value": [
     {
      "label": "5時間",
@@ -141,10 +140,10 @@
    ],
    "error_type": null,
    "consecutive_failures": 0,
-   "state": "just_reset",
+   "state": "ok",
    "state_icon": "🟢",
-   "state_label": "リセット直後",
-   "last_success_text": "12/19 16:12",
+   "state_label": "通常",
+   "last_success_text": "12/19 16:17",
    "reset_time": "2026-12-20T11:03:57+09:00"
   },
   {
@@ -161,8 +160,8 @@
      "reset_text": "12/21 17:13"
     }
    ],
-   "last_attempt": "2026-12-19T16:12:00.506875+09:00",
-   "last_success": "2026-12-19T16:12:00.506875+09:00",
+   "last_attempt": "2026-12-19T16:17:17.162268+09:00",
+   "last_success": "2026-12-19T16:17:17.162268+09:00",
    "last_good_value": [
     {
      "label": "週間",
@@ -177,7 +176,7 @@
    "state": "ok",
    "state_icon": "🟢",
    "state_label": "通常",
-   "last_success_text": "12/19 16:12",
+   "last_success_text": "12/19 16:17",
    "reset_time": "2026-12-21T17:13:00+09:00"
   },
   {
@@ -195,8 +194,8 @@
      "starts_at": "2026-12-16T21:34:31.812000+09:00"
     }
    ],
-   "last_attempt": "2026-12-19T16:12:00.506875+09:00",
-   "last_success": "2026-12-19T16:12:00.506875+09:00",
+   "last_attempt": "2026-12-19T16:17:17.162268+09:00",
+   "last_success": "2026-12-19T16:17:17.162268+09:00",
    "last_good_value": [
     {
      "label": "週間",
@@ -212,7 +211,7 @@
    "state": "ok",
    "state_icon": "🟢",
    "state_label": "通常",
-   "last_success_text": "12/19 16:12",
+   "last_success_text": "12/19 16:17",
    "reset_time": "2026-12-23T21:34:31.812000+09:00"
   }
  ]
