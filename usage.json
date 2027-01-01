@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-01T10:22:50.965297+09:00",
- "updated_text": "01/01 10:22",
+ "updated_at": "2027-01-01T10:27:52.023710+09:00",
+ "updated_text": "01/01 10:27",
  "services": [
   {
    "id": "claude",
@@ -10,8 +10,8 @@
    "windows": [
     {
      "label": "5時間",
-     "used_pct": 2.0,
-     "remaining_pct": 98.0,
+     "used_pct": 3.0,
+     "remaining_pct": 97.0,
      "resets_at": "2027-01-01T14:00:00+09:00",
      "reset_text": "01/01 14:00"
     },
@@ -23,13 +23,13 @@
      "reset_text": "01/06 06:00"
     }
    ],
-   "last_attempt": "2027-01-01T10:22:50.965297+09:00",
-   "last_success": "2027-01-01T10:22:50.965297+09:00",
+   "last_attempt": "2027-01-01T10:27:52.023710+09:00",
+   "last_success": "2027-01-01T10:27:52.023710+09:00",
    "last_good_value": [
     {
      "label": "5時間",
-     "used_pct": 2.0,
-     "remaining_pct": 98.0,
+     "used_pct": 3.0,
+     "remaining_pct": 97.0,
      "resets_at": "2027-01-01T14:00:00+09:00",
      "reset_text": "01/01 14:00"
     },
@@ -46,7 +46,7 @@
    "state": "ok",
    "state_icon": "🟢",
    "state_label": "通常",
-   "last_success_text": "01/01 10:22",
+   "last_success_text": "01/01 10:27",
    "reset_time": "2027-01-06T06:00:00+09:00"
   },
   {
@@ -71,8 +71,8 @@
     }
    ],
    "note": "Codex最終利用 2027-01-01T01:22:07.875Z の記録から算出",
-   "last_attempt": "2027-01-01T10:22:50.965297+09:00",
-   "last_success": "2027-01-01T10:22:50.965297+09:00",
+   "last_attempt": "2027-01-01T10:27:52.023710+09:00",
+   "last_success": "2027-01-01T10:27:52.023710+09:00",
    "last_good_value": [
     {
      "label": "5時間",
@@ -94,7 +94,7 @@
    "state": "ok",
    "state_icon": "🟢",
    "state_label": "通常",
-   "last_success_text": "01/01 10:22",
+   "last_success_text": "01/01 10:27",
    "reset_time": "2027-01-08T10:21:05+09:00"
   },
   {
@@ -105,33 +105,33 @@
    "windows": [
     {
      "label": "5時間",
-     "used_pct": 11.3,
-     "remaining_pct": 88.7,
+     "used_pct": 12.5,
+     "remaining_pct": 87.5,
      "resets_at": "2027-01-01T14:38:22+09:00",
      "reset_text": "01/01 14:38"
     },
     {
      "label": "週間",
-     "used_pct": 50.9,
-     "remaining_pct": 49.1,
+     "used_pct": 52.4,
+     "remaining_pct": 47.6,
      "resets_at": "2027-01-03T11:03:57+09:00",
      "reset_text": "01/03 11:03"
     }
    ],
-   "last_attempt": "2027-01-01T10:22:50.965297+09:00",
-   "last_success": "2027-01-01T10:22:50.965297+09:00",
+   "last_attempt": "2027-01-01T10:27:52.023710+09:00",
+   "last_success": "2027-01-01T10:27:52.023710+09:00",
    "last_good_value": [
     {
      "label": "5時間",
-     "used_pct": 11.3,
-     "remaining_pct": 88.7,
+     "used_pct": 12.5,
+     "remaining_pct": 87.5,
      "resets_at": "2027-01-01T14:38:22+09:00",
      "reset_text": "01/01 14:38"
     },
     {
      "label": "週間",
-     "used_pct": 50.9,
-     "remaining_pct": 49.1,
+     "used_pct": 52.4,
+     "remaining_pct": 47.6,
      "resets_at": "2027-01-03T11:03:57+09:00",
      "reset_text": "01/03 11:03"
     }
@@ -141,7 +141,7 @@
    "state": "ok",
    "state_icon": "🟢",
    "state_label": "通常",
-   "last_success_text": "01/01 10:22",
+   "last_success_text": "01/01 10:27",
    "reset_time": "2027-01-03T11:03:57+09:00"
   },
   {
@@ -158,8 +158,8 @@
      "reset_text": "01/04 17:25"
     }
    ],
-   "last_attempt": "2027-01-01T10:22:50.965297+09:00",
-   "last_success": "2027-01-01T10:22:50.965297+09:00",
+   "last_attempt": "2027-01-01T10:27:52.023710+09:00",
+   "last_success": "2027-01-01T10:27:52.023710+09:00",
    "last_good_value": [
     {
      "label": "週間",
@@ -174,7 +174,7 @@
    "state": "ok",
    "state_icon": "🟢",
    "state_label": "通常",
-   "last_success_text": "01/01 10:22",
+   "last_success_text": "01/01 10:27",
    "reset_time": "2027-01-04T17:25:00+09:00"
   },
   {
@@ -192,8 +192,8 @@
      "starts_at": "2026-12-30T21:34:31.812000+09:00"
     }
    ],
-   "last_attempt": "2027-01-01T10:22:50.965297+09:00",
-   "last_success": "2027-01-01T10:22:50.965297+09:00",
+   "last_attempt": "2027-01-01T10:27:52.023710+09:00",
+   "last_success": "2027-01-01T10:27:52.023710+09:00",
    "last_good_value": [
     {
      "label": "週間",
@@ -209,7 +209,7 @@
    "state": "ok",
    "state_icon": "🟢",
    "state_label": "通常",
-   "last_success_text": "01/01 10:22",
+   "last_success_text": "01/01 10:27",
    "reset_time": "2027-01-06T21:34:31.812000+09:00"
   }
  ]
